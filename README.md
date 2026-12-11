@@ -4,7 +4,7 @@ Software Engineering graduate based in Johannesburg, South Africa, with a BSc in
 
 I build practical software across mobile, web and backend development, with experience in Flutter/Firebase applications, Java systems, PHP/MySQL platforms and modern web applications using Next.js and TypeScript.
 
-I am currently completing an IT and networking learnership at QneticX while preparing for the CompTIA Network+ certification.
+I am CompTIA Network+ certified (N10-009), having earned my certification on 27 November 2026 following IT and networking training at QneticX.
 
 ## About Me
 
@@ -12,8 +12,13 @@ I am currently completing an IT and networking learnership at QneticX while prep
 - Golden Key International Honour Society Member
 - Interested in Graduate and Junior Software Developer opportunities
 - Experience developing mobile, web, desktop and database-driven applications
-- Currently expanding my technical foundation through networking and CompTIA Network+ preparation
+- CompTIA Network+ certified, with IT and networking training at QneticX
 - Based in Johannesburg, South Africa
+
+## Certifications & Training
+
+- **CompTIA Network+ (N10-009)** — CompTIA, earned 27 November 2026
+- **IT & Networking Training** — QneticX, 2026
 
 ## Technical Skills
 
@@ -31,6 +36,9 @@ Firebase • Cloud Firestore • Firebase Cloud Functions • Node.js • Fireba
 
 ### Databases
 MySQL • SQL • Cloud Firestore
+
+### Networking
+Network fundamentals • IP addressing and subnetting • Network troubleshooting • Network security
 
 ### Tools
 Git • GitHub • Android Studio • IntelliJ IDEA • NetBeans • Cursor • Maven • XAMPP • Firebase CLI
@@ -74,8 +82,7 @@ Applied object-oriented programming, database integration, CRUD operations, vali
 
 ## Currently
 
-- Completing an IT & Networking Learnership at QneticX
-- Preparing for the CompTIA Network+ certification
+- Applying my CompTIA Network+ knowledge alongside my software engineering skills
 - Improving and documenting my software development portfolio
 - Open to Graduate and Junior Software Developer opportunities
 
